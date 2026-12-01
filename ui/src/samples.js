@@ -1,0 +1,3 @@
+const make = (name, width, height, finish) => '<?xml version="1.0" encoding="UTF-8"?>\n<cabinet-plan version="1">\n  <room name="' + name + '">\n    <measurements width-mm="' + width + '" height-mm="' + height + '"/>\n    <finish>' + finish + '</finish>\n  </room>\n</cabinet-plan>\n';
+export const clean = [{name:'kitchen.xml',xml:make('Kitchen','3210.50','2438','White oak')},{name:'bath.xml',xml:make('Bath','1828','2200','Painted maple')}];
+export const duplicate = [clean[0],{name:'kitchen-revision.xml',xml:make(' kitchen ','3090','2438','Painted maple')}];

@@ -1,0 +1,8 @@
+bin/
+obj/
+wwwroot/
+ui/node_modules/
+ui/playwright-report/
+ui/test-results/
+*.user
+.env*
